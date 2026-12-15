@@ -1,0 +1,20 @@
+{
+  "name": "html_page",
+  "package": "pytest-html-reporter",
+  "version": "1.0.0",
+  "title": "مكتبة html_page للغة APL",
+  "description": "مكتبة html_page للغة APL. كلمات عربية للغة APL تلف حزمة html_page.",
+  "entry": "html_page_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytest-html-reporter"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "html_page"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-html_page"
+}
